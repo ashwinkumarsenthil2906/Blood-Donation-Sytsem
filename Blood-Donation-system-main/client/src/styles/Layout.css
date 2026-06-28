@@ -1,0 +1,87 @@
+.sidebar {
+  height: 100vh !important;
+  background: linear-gradient(180deg, #d5abab, #ca0f41);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  color: white;
+  padding: 20px 0;
+  position: fixed;
+  width: 250px;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.menu {
+  padding-top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.menu-item {
+  padding: 15px 20px;
+  transition: background-color 0.3s, transform 0.3s;
+  border-radius: 8px;
+}
+
+.menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateX(5px);
+  cursor: pointer;
+}
+
+.menu-item a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: color 0.3s;
+}
+
+.menu-item i {
+  font-size: 1.2rem;
+  color: white;
+  transition: color 0.3s;
+}
+
+.active {
+  background-color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.active a,
+.active i {
+  color: #2e3200;
+}
+
+/* Responsive: collapse sidebar on small screens */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    width: 70px;
+    padding: 10px 0;
+  }
+
+  .menu-item a {
+    font-size: 0;
+    gap: 0;
+  }
+
+  .menu-item i {
+    font-size: 1.4rem;
+  }
+
+  .menu-item:hover {
+    transform: none;
+  }
+
+  .active {
+    padding: 10px;
+  }
+
+  .active a {
+    font-size: 0;
+  }
+}
